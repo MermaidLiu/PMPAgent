@@ -1,0 +1,5 @@
+case_id,age,gender,grade_label,ca125,cea,ascites,tumor_size,ki67,notes
+PMP-001,58,F,high,892.5,12.3,1,8.2,45.0,高级别浆液性
+PMP-002,45,F,low,35.2,2.1,0,3.5,8.0,低级别黏液性
+PMP-003,62,F,high,1250.0,18.7,1,12.1,60.0,高级别
+PMP-004,51,F,low,28.0,1.8,0,2.8,5.0,低级别
